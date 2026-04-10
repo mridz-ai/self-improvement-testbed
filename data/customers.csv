@@ -1,0 +1,24 @@
+customer_id,full_name,email,company,country,signup_date,plan_tier,monthly_volume,status
+CUST-001,Alice Wang,alice.wang@techcorp.com,TechCorp Inc,US,15/06/2024,enterprise,245000,active
+CUST-002,Bob M�ller,bob.mueller@dataflow.io,DataFlow GmbH,DE,22/08/2024,professional,87000,active
+CUST-003,Carol Jenkins,carol.jenkins@startup.co,StartUp Co,US,03/11/2024,enterprise,150000,active
+CUST-004,Dave Nakamura,dave.nakamura@finops.com,FinOps Ltd,JP,18/01/2025,professional,34000,churned
+CUST-005,Elena Rossi,elena.rossi@mediaco.eu,MediaCo Srl,IT,07/03/2025,standard,12000,active
+CUST-006,Frank Osei,frank.osei@logicorp.com,LogiCorp,GH,29/04/2025,enterprise,560000,active
+CUST-007,Grace Liu,grace.liu@ecommhub.cn,eComm Hub,CN,14/07/2025,professional,89000,active
+CUST-008,Hassan Khan,hassan.khan@devstudio.pk,DevStudio,PK,02/09/2025,standard,4500,suspended
+CUST-009,Ir�ne Dubois,irene.dubois@retailx.fr,RetailX SA,FR,19/10/2025,enterprise,320000,active
+CUST-010,James Smith,james.smith@cloudops.au,CloudOps Pty,AU,05/12/2025,professional,67500,active
+CUST-011,Kate Nov�k,kate.novak@fintechlab.cz,FinTech Lab,CZ,11/01/2026,enterprise,185000,active
+CUST-012,Liam Murphy,liam.murphy@payscale.ie,PayScale IE,IE,28/02/2026,professional,92000,active
+CUST-013,Maria Gonz�lez,maria.gonzalez@shopnet.mx,ShopNet MX,MX,15/03/2026,professional,210000,active
+CUST-014,Nikos Papadopoulos,nikos.papadopoulos@hellasfin.gr,HellasFin,GR,01/04/2025,standard,78000,active
+CUST-015,Olivia Chen,olivia.chen@neuralai.sg,NeuralAI,SG,20/05/2025,enterprise,1250000,active
+CUST-016,Peter van den Berg,peter.vandenberg@dutchpay.nl,DutchPay BV,NL,08/07/2025,enterprise,340000,active
+CUST-017,Quinn Taylor,quinn.taylor@saasify.com,SaaSify,US,14/09/2025,standard,5600,churned
+CUST-018,Rachel Kim,rachel.kim@paybridge.kr,PayBridge,KR,03/11/2025,enterprise,420000,active
+CUST-019,Samuel Adeyemi,samuel.adeyemi@lagospay.ng,LagosPay,NG,22/12/2025,professional,160000,active
+CUST-020,Tanya Ivanova,tanya.ivanova@cybervault.ru,CyberVault,RU,09/01/2026,professional,95000,churned
+CUST-021,Uma Patel,uma.patel@quickbooks.in,QuickBooks IN,IN,17/02/2026,enterprise,280000,active
+CUST-022,Victor Santos,victor.santos@brazilpay.br,BrazilPay,BR,05/03/2026,professional,110000,active
+CUST-023,Alice Wang,alice.wang@techcorp.com,TechCorp Inc.,US,15/06/2024,enterprise,245000,active

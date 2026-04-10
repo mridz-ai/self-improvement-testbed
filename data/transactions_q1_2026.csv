@@ -1,0 +1,23 @@
+txn_id,merchant_id,customer_email,total_rev,currency,status,payment_method,txn_date,description
+TXN-00001,MCH-1001,alice.wang@techcorp.com,2450.00,USD,completed,credit_card,05/01/2026,Enterprise license renewal
+TXN-00002,MCH-1001,bob.mueller@dataflow.io,875.50,USD,completed,bank_transfer,12/01/2026,Monthly SaaS subscription
+TXN-00003,MCH-1002,carol.jenkins@startup.co,15000.00,USD,completed,wire_transfer,15/01/2026,Annual platform license
+TXN-00004,MCH-1001,dave.nakamura@finops.com,340.00,USD,refunded,credit_card,22/01/2026,API overage charges
+TXN-00005,MCH-1003,elena.rossi@mediaco.eu,1200.00,EUR,completed,credit_card,28/01/2026,Q1 media analytics package
+TXN-00006,MCH-1001,frank.osei@logicorp.com,5600.00,USD,completed,bank_transfer,03/02/2026,Custom integration setup
+TXN-00007,MCH-1002,grace.liu@ecommhub.cn,890.00,USD,completed,credit_card,07/02/2026,Standard plan upgrade
+TXN-00008,MCH-1001,hassan.khan@devstudio.pk,450.00,USD,failed,credit_card,11/02/2026,Developer seat addition
+TXN-00009,MCH-1003,irene.dubois@retailx.fr,3200.00,EUR,completed,wire_transfer,14/02/2026,Enterprise onboarding
+TXN-00010,MCH-1002,james.smith@cloudops.au,675.00,AUD,completed,credit_card,19/02/2026,Monitoring add-on
+TXN-00011,MCH-1001,kate.novak@fintechlab.cz,1850.00,USD,completed,bank_transfer,25/02/2026,Compliance module license
+TXN-00012,MCH-1001,liam.murphy@payscale.ie,920.00,EUR,completed,credit_card,01/03/2026,HR integration tier 2
+TXN-00013,MCH-1002,maria.gonzalez@shopnet.mx,2100.00,USD,completed,credit_card,04/03/2026,Premium analytics bundle
+TXN-00014,MCH-1003,nikos.papadopoulos@hellasfin.gr,780.00,EUR,completed,bank_transfer,08/03/2026,Basic compliance package
+TXN-00015,MCH-1001,olivia.chen@neuralai.sg,12500.00,USD,completed,wire_transfer,11/03/2026,ML pipeline integration
+TXN-00016,MCH-1001,peter.vandenberg@dutchpay.nl,3400.00,EUR,completed,bank_transfer,15/03/2026,Bulk processing license
+TXN-00017,MCH-1002,quinn.taylor@saasify.com,560.00,USD,failed,credit_card,18/03/2026,Trial conversion payment
+TXN-00018,MCH-1001,rachel.kim@paybridge.kr,4200.00,USD,completed,wire_transfer,22/03/2026,Asia-Pacific gateway setup
+TXN-00019,MCH-1003,samuel.adeyemi@lagospay.ng,1600.00,USD,completed,bank_transfer,25/03/2026,Local payment method integration
+TXN-00020,MCH-1001,tanya.ivanova@cybervault.ru,950.00,USD,refunded,credit_card,28/03/2026,Security audit tool license
+TXN-00021,MCH-1002,uma.patel@quickbooks.in,2800.00,USD,completed,credit_card,30/03/2026,Accounting sync premium
+TXN-00022,MCH-1001,victor.santos@brazilpay.br,1100.00,USD,completed,bank_transfer,31/03/2026,Payment orchestration setup
